@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rafael Rodrigues da Silva | Professor, Músico e Palestrante</title>
+    <meta name="description"
+        content="Site oficial de Rafael Rodrigues da Silva. Explorando a educação baseada em evidências, música e inovação.">
+
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome (Minimal Icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div id="app">
+        <!-- Home View -->
+        <main class="home-view">
+            <header class="header-area">
+                <h1 class="main-title">Educação, Criatividade & Inovação</h1>
+                <p class="subtitle">Reunindo pesquisa baseada em evidências, gestão de sala de aula e a sensibilidade da
+                    arte para transformar a educação.</p>
+            </header>
+
+            <nav class="nav-grid">
+                <!-- Card 1 -->
+                <article class="nav-card" onclick="openTab('professor')">
+                    <i class="fas fa-university"></i>
+                    <span>Professor</span>
+                </article>
+
+                <!-- Card 2 -->
+                <article class="nav-card" onclick="openTab('musico')">
+                    <i class="fas fa-music"></i>
+                    <span>Músico</span>
+                </article>
+
+                <!-- Card 3 -->
+                <article class="nav-card" onclick="openTab('palestrante')">
+                    <i class="fas fa-chalkboard-teacher"></i>
+                    <span>Palestrante</span>
+                </article>
+
+                <!-- Card 4 -->
+                <article class="nav-card" onclick="openTab('podcast')">
+                    <i class="fas fa-microphone"></i>
+                    <span>Podcast & Ideias</span>
+                </article>
+
+                <!-- Card 5 -->
+                <article class="nav-card" onclick="openTab('livros')">
+                    <i class="fas fa-book"></i>
+                    <span>Publicações</span>
+                </article>
+
+                <!-- Card 6 -->
+                <article class="nav-card" onclick="openTab('sobre')">
+                    <i class="fas fa-user"></i>
+                    <span>Sobre Mim</span>
+                </article>
+
+                <!-- Card 7 -->
+                <article class="nav-card" onclick="openTab('contato')">
+                    <i class="fas fa-envelope"></i>
+                    <span>Contato</span>
+                </article>
+
+                <!-- Card 8 (Empty for Balance) -->
+                <article class="nav-card" style="opacity: 0.3; cursor: default;">
+                    <i class="fas fa-plus"></i>
+                    <span>Em breve</span>
+                </article>
+            </nav>
+        </main>
+
+        <!-- Content Overlay -->
+        <div id="content-overlay" class="content-overlay">
+            <header class="content-header">
+                <div class="back-btn" onclick="closeTab()">
+                    <i class="fas fa-arrow-left"></i> Voltar
+                </div>
+            </header>
+
+            <div class="content-body">
+                <div id="dynamic-content" class="content-container">
+                    <!-- Content injected via JS -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hidden Content Templates -->
+    <div style="display: none;">
+
+        <!-- Professor -->
+        <article id="content-professor">
+            <h2>Professor (Unipampa)</h2>
+            <div class="placeholder-image">Foto: Sala de Aula Universitária</div>
+            <p>Ensino, Pesquisa e Extensão. Explorando práticas pedagógicas e gestão educacional com rigor científico.
+            </p>
+            <p>Focado em gestão de sala de aula e no combate à indisciplina através de metodologias ativas e evidências
+                científicas.</p>
+        </article>
+
+        <!-- Músico -->
+        <article id="content-musico">
+            <h2>Músico e Compositor</h2>
+            <div class="placeholder-image">Foto: Tocando Instrumento</div>
+            <p>Composições originais, interpretações e o Duo com Cibele Martinez. A arte como expressão fundamental do
+                ser humano e ferramenta educativa.</p>
+        </article>
+
+        <!-- Palestrante -->
+        <article id="content-palestrante">
+            <h2>Palestrante</h2>
+            <div class="placeholder-image">Foto: Palestrando em Evento</div>
+            <p>Leve debates de alto nível sobre educação e inovação para sua instituição. Transformando a teoria em
+                prática aplicável no dia a dia escolar.</p>
+        </article>
+
+        <!-- Podcast -->
+        <article id="content-podcast">
+            <h2>Podcast & Ideias</h2>
+            <div class="placeholder-image">Podcast e Inovação</div>
+            <p>Conversas profundas sobre o futuro da educação, cultura e ciência. Acompanhe os últimos episódios e
+                artigos que exploram a interseção entre arte e conhecimento.</p>
+        </article>
+
+        <!-- Publicações -->
+        <article id="content-livros">
+            <h2>Livros e Publicações</h2>
+            <div class="placeholder-image">Capa do Livro Principal</div>
+            <p>Pesquisas aplicadas e obras literárias que buscam fundamentar a prática docente na ciência e na reflexão
+                crítica.</p>
+        </article>
+
+        <!-- Sobre -->
+        <article id="content-sobre">
+            <h2>Sobre Mim</h2>
+            <div class="placeholder-image">Rafael Rodrigues da Silva</div>
+            <p>Professor, músico e pesquisador dedicado a transformar a educação através da integração entre ciência,
+                arte e inovação pedagógica.</p>
+        </article>
+
+        <!-- Contato -->
+        <article id="content-contato">
+            <h2>Contato</h2>
+            <p>Para convites de palestras, consultorias ou parcerias artísticas, entre em contato:</p>
+            <p><strong>Email:</strong> rafaelsilva.pr@gmail.com</p>
+        </article>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
